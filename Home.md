@@ -1,9 +1,8 @@
 Welcome to the module-demo-superhero wiki!
 
 TODO: Write documentation and insert link  
-TODO: Finish the date meta data in various parts.  
-TODO: Finish the dynamic classes and IDs in various parts.  
-TODO: Create the tag cloud part  
+TODO: Finish the date meta data in various parts when the CMS date bugs are worked out.  
+TODO: Finish the dynamic classes and IDs in various parts.
 TODO: Create the Meta part with login/out and stuff.  
 TODO: Finish the RSS page when CMS bug with CDATA is fixed.  
 TODO: Finish the comments part.  
